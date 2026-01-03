@@ -1,0 +1,267 @@
+/**
+ * Order Status Page Styles
+ */
+
+/* ==================== Header ==================== */
+.header {
+    position: sticky;
+    top: 0;
+    background-color: white;
+    border-bottom: 1px solid var(--color-border-light);
+    box-shadow: var(--shadow-sm);
+    z-index: var(--z-sticky);
+    padding: var(--spacing-md) 0;
+}
+
+.header-content {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+.header-title {
+    font-size: var(--font-size-2xl);
+    font-weight: var(--font-weight-bold);
+    color: var(--color-text-primary);
+    margin: 0;
+}
+
+.header-subtitle {
+    font-size: var(--font-size-sm);
+    color: var(--color-text-secondary);
+    margin: var(--spacing-xs) 0 0;
+}
+
+/* ==================== Main Content ==================== */
+.main-content {
+    padding-bottom: calc(var(--nav-height) + var(--spacing-md));
+    min-height: calc(100vh - 70px - var(--nav-height));
+    padding-top: var(--spacing-md);
+}
+
+.orders-section {
+    margin-bottom: var(--spacing-2xl);
+}
+
+.section-title {
+    font-size: var(--font-size-lg);
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-text-primary);
+    margin-bottom: var(--spacing-md);
+}
+
+.loading-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-md);
+    padding: var(--spacing-3xl) 0;
+}
+
+/* ==================== Order Card ==================== */
+.order-card {
+    background-color: white;
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-sm);
+    border: 2px solid var(--color-border-light);
+    margin-bottom: var(--spacing-md);
+    overflow: hidden;
+    transition: all var(--transition-base);
+}
+
+.order-card:hover {
+    box-shadow: var(--shadow-md);
+}
+
+.order-header {
+    padding: var(--spacing-md);
+    border-bottom: 1px solid var(--color-border-light);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(to right, var(--color-bg-secondary), white);
+}
+
+.order-info {
+    flex: 1;
+}
+
+.order-id {
+    font-size: var(--font-size-sm);
+    color: var(--color-text-secondary);
+    margin-bottom: var(--spacing-xs);
+}
+
+.order-time {
+    font-size: var(--font-size-xs);
+    color: var(--color-text-muted);
+}
+
+.order-status-badge {
+    padding: var(--spacing-xs) var(--spacing-md);
+    border-radius: var(--radius-full);
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-semibold);
+    color: white;
+    white-space: nowrap;
+}
+
+.order-body {
+    padding: var(--spacing-md);
+}
+
+.order-items-list {
+    margin-bottom: var(--spacing-md);
+}
+
+.order-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: var(--spacing-sm) 0;
+    gap: var(--spacing-md);
+}
+
+.order-item:not(:last-child) {
+    border-bottom: 1px solid var(--color-border-light);
+}
+
+.order-item-info {
+    flex: 1;
+}
+
+.order-item-name {
+    font-size: var(--font-size-base);
+    font-weight: var(--font-weight-medium);
+    color: var(--color-text-primary);
+    margin-bottom: var(--spacing-xs);
+}
+
+.order-item-quantity {
+    font-size: var(--font-size-sm);
+    color: var(--color-text-secondary);
+}
+
+.order-item-status {
+    flex-shrink: 0;
+}
+
+.item-status-badge {
+    display: inline-block;
+    padding: 4px var(--spacing-sm);
+    border-radius: var(--radius-md);
+    font-size: var(--font-size-xs);
+    font-weight: var(--font-weight-medium);
+    color: white;
+}
+
+.order-footer {
+    padding: var(--spacing-md);
+    background-color: var(--color-bg-secondary);
+    border-top: 1px solid var(--color-border-light);
+}
+
+.order-note {
+    font-size: var(--font-size-sm);
+    color: var(--color-text-secondary);
+    margin-bottom: var(--spacing-sm);
+    font-style: italic;
+}
+
+.order-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: var(--font-size-lg);
+    font-weight: var(--font-weight-bold);
+}
+
+.order-total-label {
+    color: var(--color-text-primary);
+}
+
+.order-total-amount {
+    color: var(--color-primary-600);
+}
+
+/* ==================== Empty State ==================== */
+.empty-orders {
+    text-align: center;
+    padding: var(--spacing-3xl) var(--spacing-md);
+}
+
+.empty-orders-icon {
+    font-size: 80px;
+    margin-bottom: var(--spacing-md);
+}
+
+.empty-orders-title {
+    font-size: var(--font-size-xl);
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-text-primary);
+    margin-bottom: var(--spacing-sm);
+}
+
+.empty-orders-description {
+    font-size: var(--font-size-base);
+    color: var(--color-text-secondary);
+    margin-bottom: var(--spacing-xl);
+}
+
+/* ==================== Auto-refresh Indicator ==================== */
+.refresh-indicator {
+    position: fixed;
+    top: 80px;
+    right: var(--spacing-md);
+    background-color: white;
+    padding: var(--spacing-xs) var(--spacing-sm);
+    border-radius: var(--radius-full);
+    box-shadow: var(--shadow-md);
+    font-size: var(--font-size-xs);
+    color: var(--color-text-secondary);
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-xs);
+    z-index: var(--z-dropdown);
+    animation: fadeIn var(--transition-base);
+}
+
+.refresh-indicator.refreshing {
+    color: var(--color-primary-600);
+}
+
+/* ==================== Animations ==================== */
+@keyframes slideInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.order-card {
+    animation: slideInLeft var(--transition-base);
+}
+
+.order-card:nth-child(1) { animation-delay: 0s; }
+.order-card:nth-child(2) { animation-delay: 0.05s; }
+.order-card:nth-child(3) { animation-delay: 0.1s; }
+.order-card:nth-child(4) { animation-delay: 0.15s; }
+.order-card:nth-child(5) { animation-delay: 0.2s; }
+
+@keyframes pulse {
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.5;
+    }
+}
+
+.refreshing .loading {
+    animation: spin 0.8s linear infinite, pulse 1.5s ease-in-out infinite;
+}

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="description" content="Vườn Quê Restaurant - Hệ thống đặt món trực tuyến">
+    <meta name="theme-color" content="#22c55e">
+    <title>Vườn Quê Restaurant</title>
+    
+    <!-- Redirect to menu page with table number -->
+    <script>
+        // Get table number from URL and redirect to menu
+        const urlParams = new URLSearchParams(window.location.search);
+        const tableNumber = urlParams.get('ban');
+        
+        if (tableNumber) {
+            window.location.href = `pages/menu.html?ban=${tableNumber}`;
+        } else {
+            // If no table number, redirect to menu anyway
+            window.location.href = 'pages/menu.html';
+        }
+    </script>
+</head>
+<body>
+    <div style="display: flex; align-items: center; justify-content: center; height: 100vh; font-family: sans-serif;">
+        <p>Đang chuyển hướng...</p>
+    </div>
+</body>
+</html>
